@@ -1,4 +1,4 @@
-# This code is from git http
+# This code is linting verification
 from flask import Flask, render_template
 app = Flask(__name__)
 
